@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="FactLot — Open-Core Commercial Real Estate Infrastructure">
+  <defs>
+    <radialGradient id="glow-v" cx="84%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#b83707" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#b83707" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-e" cx="14%" cy="86%" r="42%">
+      <stop offset="0%" stop-color="#0a6a57" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0a6a57" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#12171c" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="arc-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a6a57" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#b83707" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#b83707" stop-opacity="0.85"/>
+    </linearGradient>
+    <style>
+      .pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: surveyPulse 4.2s ease-out infinite;
+      }
+      .pulse-ring-2 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: surveyPulse 4.2s ease-out 2.1s infinite;
+      }
+      .corridor-flow {
+        stroke-dasharray: 6 6;
+        animation: dashFlow 18s linear infinite;
+      }
+      @keyframes surveyPulse {
+        0% { transform: scale(0.85); opacity: 0.6; }
+        70% { transform: scale(1.85); opacity: 0; }
+        100% { transform: scale(1.85); opacity: 0; }
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 120; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring, .pulse-ring-2, .corridor-flow { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Warm Alabaster Canvas -->
+  <rect width="1200" height="320" rx="16" fill="#f4f1ea"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-v)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-e)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" stroke="#12171c" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Subtle corner survey registration reticles -->
+  <g stroke="#12171c" stroke-opacity="0.28" stroke-width="1.2">
+    <path d="M 18 30 L 18 18 L 30 18"/>
+    <path d="M 1170 18 L 1182 18 L 1182 30"/>
+    <path d="M 18 290 L 18 302 L 30 302"/>
+    <path d="M 1170 302 L 1182 302 L 1182 290"/>
+  </g>
+
+  <!-- Right-side Architectural Survey Parcel Mark + Animated Beacon -->
+  <g transform="translate(918, 48)">
+    <circle cx="106" cy="106" r="96" stroke="#12171c" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="106" cy="106" r="74" stroke="#12171c" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 6"/>
+    <line x1="106" y1="2" x2="106" y2="18" stroke="#12171c" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="106" y1="194" x2="106" y2="210" stroke="#12171c" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="2" y1="106" x2="18" y2="106" stroke="#12171c" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="194" y1="106" x2="210" y2="106" stroke="#12171c" stroke-opacity="0.22" stroke-width="1"/>
+    <path d="M 48 80 L 138 56 L 162 152 L 66 174 Z" fill="#12171c" fill-opacity="0.04" stroke="#12171c" stroke-width="4.5" stroke-linejoin="round"/>
+    <circle cx="66" cy="174" r="5" fill="#0a6a57" stroke="#f4f1ea" stroke-width="2.5"/>
+    <circle class="pulse-ring" cx="138" cy="56" r="14" stroke="#b83707" stroke-width="1.5" fill="none"/>
+    <circle class="pulse-ring-2" cx="138" cy="56" r="14" stroke="#b83707" stroke-width="1.2" fill="none"/>
+    <circle cx="138" cy="56" r="14" fill="#b83707" stroke="#f4f1ea" stroke-width="5"/>
+  </g>
+
+  <!-- Subtle Texas Corridor Elevation Graphic along bottom -->
+  <g transform="translate(56, 242)">
+    <line x1="0" y1="36" x2="770" y2="36" stroke="#12171c" stroke-opacity="0.16" stroke-width="1"/>
+    <g fill="#12171c" fill-opacity="0.06" stroke="#12171c" stroke-opacity="0.24" stroke-width="1">
+      <rect x="20" y="22" width="10" height="14"/>
+      <rect x="33" y="14" width="13" height="22"/>
+      <rect x="49" y="24" width="9" height="12"/>
+    </g>
+    <g fill="#12171c" fill-opacity="0.06" stroke="#12171c" stroke-opacity="0.24" stroke-width="1">
+      <rect x="652" y="20" width="12" height="16"/>
+      <rect x="667" y="10" width="15" height="26"/>
+      <rect x="685" y="4" width="16" height="32"/>
+      <rect x="704" y="14" width="13" height="22"/>
+      <rect x="720" y="22" width="11" height="14"/>
+    </g>
+    <path class="corridor-flow" d="M 48 36 Q 370 -10 693 36" stroke="url(#arc-grad)" stroke-width="1.4" fill="none"/>
+    <circle cx="48" cy="36" r="3.5" fill="#0a6a57"/>
+    <circle cx="693" cy="36" r="3.5" fill="#b83707"/>
+    <text x="0" y="54" fill="#525963" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">SAN ANTONIO LEDGER</text>
+    <text x="275" y="54" fill="#525963" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">TEXAS CRE CORRIDOR · 87 U.S. COUNTIES</text>
+    <text x="615" y="54" fill="#525963" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">GREATER HOUSTON</text>
+  </g>
+
+  <!-- Left Content Column -->
+  <g transform="translate(56, 54)">
+    <rect x="0" y="0" width="270" height="26" rx="13" fill="#0a6a57" fill-opacity="0.09" stroke="#0a6a57" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="15" cy="13" r="3.5" fill="#0a6a57"/>
+    <text x="27" y="17" fill="#0a6a57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1">OPEN-CORE CRE INFRASTRUCTURE</text>
+
+    <text x="0" y="88" fill="#12171c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.6">FactLot</text>
+    <text x="0" y="126" fill="#3a4048" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">The open fact layer, deterministic calculators, MCP/A2A servers</text>
+    <text x="0" y="152" fill="#3a4048" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">&amp; cited public asking-rent ledgers for Commercial Real Estate.</text>
+
+    <g transform="translate(0, 174)">
+      <rect x="0" y="0" width="162" height="28" rx="6" fill="#12171c" fill-opacity="0.05" stroke="#12171c" stroke-opacity="0.16"/>
+      <text x="14" y="18" fill="#12171c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">npx -y @factlot/mcp</text>
+
+      <rect x="172" y="0" width="102" height="28" rx="6" fill="#12171c" fill-opacity="0.05" stroke="#12171c" stroke-opacity="0.16"/>
+      <text x="186" y="18" fill="#3a4048" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Apache 2.0</text>
+
+      <rect x="284" y="0" width="84" height="28" rx="6" fill="#12171c" fill-opacity="0.05" stroke="#12171c" stroke-opacity="0.16"/>
+      <text x="299" y="18" fill="#3a4048" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">FSL 1.1</text>
+
+      <rect x="378" y="0" width="112" height="28" rx="6" fill="#b83707" fill-opacity="0.1" stroke="#b83707" stroke-opacity="0.34"/>
+      <text x="394" y="18" fill="#b83707" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">factlot.com</text>
+    </g>
+  </g>
+</svg>
