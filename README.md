@@ -36,8 +36,11 @@
 ### Connect an AI Agent in 10 Seconds
 
 ```bash
-# Run the official FactLot MCP server locally (Claude Desktop, Cursor, Windsurf, Gemini CLI)
-npx -y @factlot/mcp
+# Connect Claude Code directly to the live hosted FactLot MCP server (67 tools, zero key on free tier)
+claude mcp add --transport http factlot https://api.factlot.com/mcp
+
+# Or run the local standalone stdio MCP server directly from the GitHub release
+npx -y https://github.com/9mp96ygnbk-alt/factlot/releases/download/v0.5.0/factlot-mcp-standalone-0.5.0.tgz
 ```
 
 | Endpoint | Protocol | URL |
